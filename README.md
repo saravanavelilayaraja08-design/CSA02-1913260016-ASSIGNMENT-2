@@ -3,8 +3,8 @@
 
 ## Student Details
 
-- **Student Name:** Yukesh Babu V
-- **Register Number:** 1914260115
+- **Student Name:** saravanavel i
+- **Register Number:** 1913260016
 - **IDE:** Dev-C++
 - **Compiler:** TDM-GCC
 - **Compiler Version:** GCC 4.9.2 (64-bit Release)
